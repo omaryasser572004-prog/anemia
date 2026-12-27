@@ -1,0 +1,134 @@
+{
+  "model_name": "Anemia Clinical Diagnostic AI Suite",
+  "dataset_size": 3000,
+  "symptoms_screening_model": {
+    "accuracy": 1.0,
+    "f1_score": 1.0,
+    "features": [
+      "age",
+      "gender",
+      "fatigue",
+      "dizziness",
+      "weakness",
+      "short_breath",
+      "cold_hands",
+      "headache",
+      "symptoms_count"
+    ]
+  },
+  "comprehensive_diagnostic_model": {
+    "accuracy": 1.0,
+    "f1_score": 1.0,
+    "classification_report": {
+      "Normal": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 239.0
+      },
+      "Iron Deficiency (IDA)": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 207.0
+      },
+      "B12/Folate Deficiency": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 91.0
+      },
+      "Normocytic Anemia": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 63.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 600.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 600.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        239,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        207,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        91,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        63
+      ]
+    ],
+    "feature_importances": {
+      "mcv": 0.2864,
+      "hemoglobin": 0.1968,
+      "ferritin": 0.1774,
+      "b12": 0.1305,
+      "rbc": 0.1213,
+      "fatigue": 0.0371,
+      "weakness": 0.017,
+      "dizziness": 0.012,
+      "short_breath": 0.0095,
+      "cold_hands": 0.0078,
+      "headache": 0.0021,
+      "age": 0.0011,
+      "gender": 0.001
+    },
+    "class_labels": [
+      "Normal",
+      "Iron Deficiency (IDA)",
+      "B12/Folate Deficiency",
+      "Normocytic Anemia"
+    ]
+  },
+  "clinical_thresholds": {
+    "hemoglobin": {
+      "female_normal_min": 12.0,
+      "male_normal_min": 13.0,
+      "mild_min": 11.0,
+      "moderate_min": 8.0,
+      "severe_threshold": 8.0
+    },
+    "mcv": {
+      "microcytic_max": 80.0,
+      "normocytic_range": [
+        80.0,
+        100.0
+      ],
+      "macrocytic_min": 100.0
+    },
+    "ferritin": {
+      "deficiency_threshold": 15.0,
+      "depleted_threshold": 30.0
+    },
+    "b12": {
+      "deficiency_threshold": 200.0,
+      "borderline_threshold": 300.0
+    }
+  }
+}

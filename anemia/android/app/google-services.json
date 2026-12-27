@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "964554976594",
+    "project_id": "anemia-2027",
+    "storage_bucket": "anemia-2027.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:964554976594:android:bb23ca15b477964240de8b",
+        "android_client_info": {
+          "package_name": "com.graduation.project.kdstudios.anemia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMH1nyIKu3DGrg54MIxF6LHSveVCdMWxg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

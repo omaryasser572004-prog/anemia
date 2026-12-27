@@ -1,0 +1,41 @@
+name: anemia_ui
+description: Shared UI layer for Anemia - Mix tokens, themes, reusable widgets, and Slang localization.
+publish_to: none
+version: 1.0.0
+resolution: workspace
+
+environment:
+  sdk: ^3.11.4
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  anemia_core:
+    path: ../anemia_core
+
+  # Theming
+  mix: ^1.7.0
+
+  # Utils
+  intl: ^0.20.2
+
+  # Localization
+  slang: ^4.8.1
+  slang_flutter: ^4.8.0
+
+  # UI components
+  cached_network_image: ^3.4.1
+  fluttertoast: ^9.0.0
+  gap: ^3.0.1
+  skeletonizer: ^2.1.0+1
+  flutter_animate: ^4.5.2
+  url_launcher: ^6.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.7.1
+  slang_build_runner: ^4.8.1

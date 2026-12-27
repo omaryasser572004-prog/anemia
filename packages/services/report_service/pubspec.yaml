@@ -1,0 +1,19 @@
+name: report_service
+description: PDF and printing report generation service for Anemia.
+version: 1.0.0
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  pdf: ^3.10.7
+  printing: ^5.11.1
+  intl: ^0.20.2
+  anemia_core:
+    path: ../../anemia_core
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6

@@ -1,0 +1,33 @@
+{
+  "firestore": {
+    "indexes": "firestore.indexes.json"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "anemia-2027",
+          "appId": "1:964554976594:android:bb23ca15b477964240de8b",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "anemia-2027",
+          "appId": "1:964554976594:ios:c76b8a0ccd9de1d240de8b",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      }
+    },
+    "dart": {
+      "lib/firebase_options.dart": {
+        "projectId": "anemia-2027",
+        "configurations": {
+          "android": "1:964554976594:android:bb23ca15b477964240de8b",
+          "ios": "1:964554976594:ios:c76b8a0ccd9de1d240de8b"
+        }
+      }
+    }
+  }
+}

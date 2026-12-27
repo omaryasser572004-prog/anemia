@@ -1,0 +1,22 @@
+name: local_notification_service
+description: Local notification service for Anemia medicine reminders.
+version: 1.0.0
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_local_notifications: ^18.0.1
+  flutter_timezone: ^5.1.0
+  timezone: ^0.9.0
+  anemia_core:
+    path: ../../anemia_core
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter

@@ -1,0 +1,17 @@
+name: ml_kit_service
+description: Google ML Kit OCR service for Anemia lab reports.
+version: 1.0.0
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  google_mlkit_text_recognition: ^0.15.1
+  anemia_core:
+    path: ../../anemia_core
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6

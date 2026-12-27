@@ -1,0 +1,130 @@
+{
+  "version": "2.0.0",
+  "framework": "TensorFlow / Keras to TFLite FlatBuffer",
+  "symptoms_model": {
+    "features": [
+      "age",
+      "gender",
+      "fatigue",
+      "dizziness",
+      "weakness",
+      "short_breath",
+      "cold_hands",
+      "headache",
+      "symptoms_count"
+    ],
+    "input_shape": [
+      1,
+      9
+    ],
+    "output_shape": [
+      1,
+      3
+    ],
+    "accuracy": 1.0,
+    "classes": [
+      {
+        "index": 0,
+        "key": "low",
+        "label_ar": "خطر منخفض",
+        "label_en": "Low Risk"
+      },
+      {
+        "index": 1,
+        "key": "moderate",
+        "label_ar": "خطر متوسط",
+        "label_en": "Moderate Risk"
+      },
+      {
+        "index": 2,
+        "key": "high",
+        "label_ar": "خطر مرتفع",
+        "label_en": "High Risk"
+      }
+    ]
+  },
+  "diagnostic_model": {
+    "features": [
+      "age",
+      "gender",
+      "fatigue",
+      "dizziness",
+      "weakness",
+      "short_breath",
+      "cold_hands",
+      "headache",
+      "hemoglobin",
+      "rbc",
+      "mcv",
+      "ferritin",
+      "b12"
+    ],
+    "input_shape": [
+      1,
+      13
+    ],
+    "output_shape": [
+      1,
+      4
+    ],
+    "accuracy": 1.0,
+    "normalization": {
+      "means": {
+        "age": 47.9445,
+        "gender": 0.49325,
+        "fatigue": 0.48325,
+        "dizziness": 0.37375,
+        "weakness": 0.41,
+        "short_breath": 0.32925,
+        "cold_hands": 0.29775,
+        "headache": 0.26275,
+        "hemoglobin": 11.65075,
+        "rbc": 4.045815,
+        "mcv": 84.9637,
+        "ferritin": 60.2969,
+        "b12": 378.91095
+      },
+      "stds": {
+        "age": 21.308553056421722,
+        "gender": 0.5000169414484212,
+        "fatigue": 0.4997818353749391,
+        "dizziness": 0.48385893333371627,
+        "weakness": 0.4918947957871994,
+        "short_breath": 0.4699996408675265,
+        "cold_hands": 0.4573261684028988,
+        "headache": 0.44018277762701014,
+        "hemoglobin": 2.4869621393721837,
+        "rbc": 0.7135716375357655,
+        "mcv": 13.381009123429006,
+        "ferritin": 43.85431148187014,
+        "b12": 143.84345304824865
+      }
+    },
+    "classes": [
+      {
+        "index": 0,
+        "key": "normal",
+        "label_ar": "طبيعي",
+        "label_en": "Normal"
+      },
+      {
+        "index": 1,
+        "key": "ironDeficiency",
+        "label_ar": "أنيميا نقص الحديد",
+        "label_en": "Iron Deficiency Anemia"
+      },
+      {
+        "index": 2,
+        "key": "b12Deficiency",
+        "label_ar": "أنيميا نقص ب12 / الفولات",
+        "label_en": "Vitamin B12 Deficiency"
+      },
+      {
+        "index": 3,
+        "key": "normocyticAnemia",
+        "label_ar": "أنيميا عامة (خلايا طبيعية)",
+        "label_en": "Normocytic Anemia"
+      }
+    ]
+  }
+}

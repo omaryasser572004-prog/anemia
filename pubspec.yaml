@@ -1,0 +1,33 @@
+name: anemia_monorepo
+publish_to: none
+
+environment:
+  sdk: ^3.11.4
+
+workspace:
+  # Apps
+  - anemia
+
+  # Core & UI
+  - packages/anemia_core
+  - packages/anemia_ui
+
+  # Common
+  - packages/common/flutter_secure_storage_cache_repository
+
+  # Services
+  - packages/services/firestore_service
+  - packages/services/local_notification_service
+  - packages/services/ml_kit_service
+  - packages/services/report_service
+
+  # Production Repositories
+  - packages/anemia/firebase_authentication_repository
+  - packages/anemia/firestore_blood_repository
+  - packages/anemia/firestore_medicine_repository
+  - packages/anemia/firestore_challenge_repository
+  - packages/anemia/firestore_symptom_repository
+  - packages/anemia/gemini_diet_repository
+
+dev_dependencies:
+  melos: ^7.1.0
